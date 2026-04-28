@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "3965140734",
+    "firebase_url": "https://baltimore-clean-up-app-default-rtdb.firebaseio.com",
+    "project_id": "baltimore-clean-up-app",
+    "storage_bucket": "baltimore-clean-up-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3965140734:android:d670ce429113008a36afaf",
+        "android_client_info": {
+          "package_name": "org.balitmorecityschools.baltimoreclean_upapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA9n3oY8E_qvgc6ENmEpMZwNCqXpV1IlE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
